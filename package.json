@@ -1,0 +1,22 @@
+{
+  "name": "quan-ly-deadline",
+  "version": "1.0.0",
+  "description": "Phần mềm nội bộ quản lý task và deadline cho các phòng ban",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22.13"
+  },
+  "scripts": {
+    "start": "node --disable-warning=ExperimentalWarning server.js",
+    "test": "node --disable-warning=ExperimentalWarning --test \"test/*.test.js\""
+  },
+  "dependencies": {
+    "exceljs": "^4.4.0",
+    "nodemailer": "^11.1.0"
+  },
+  "overrides": {
+    "unzipper": "^0.12.5",
+    "uuid": "^11.1.1"
+  }
+}

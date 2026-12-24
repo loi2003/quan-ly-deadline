@@ -1,0 +1,16 @@
+# Mẫu dịch vụ systemd. Sửa 2 chỗ: User và đường dẫn thư mục phần mềm, rồi làm theo README (mục Linux).
+[Unit]
+Description=Quan ly deadline
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+User=deadline
+WorkingDirectory=/opt/quan-ly-deadline
+ExecStart=/usr/bin/env node --disable-warning=ExperimentalWarning server.js
+Restart=always
+RestartSec=5
+Environment=PORT=3000
+
+[Install]
+WantedBy=multi-user.target
